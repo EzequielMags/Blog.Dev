@@ -1,0 +1,31 @@
+
+
+.containerInput {
+    margin-top: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input {
+    background-image: url("../../assets/search.png");
+    background-repeat: no-repeat;
+    background-position: left;
+    background-position-x: 5%;
+    height: 25px;
+    width: 260px;
+    padding: .6rem 5rem ;
+    background-color: var(--gray-secundary);
+    color: var(--white-text);
+    border: none;
+    border-radius: 6px;
+    font-family: var(--font-principal);
+    font-size: 1rem;
+
+    outline: none;
+}
+
+.input::placeholder {
+    color: var(--white-text);
+    font-family: var(--font-principal);
+}

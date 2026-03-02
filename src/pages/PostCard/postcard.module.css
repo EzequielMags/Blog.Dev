@@ -1,0 +1,64 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.title {
+    margin-top: 6rem;
+    font-size: 1.5rem;
+}
+
+.description {
+    margin-top: 4rem;
+    font-size: 1rem;
+    text-align: justify;
+    padding: 0 1rem;
+}
+
+.url {
+    color: var(--primary-color);
+    margin-top: 2rem;
+    font-weight: 500;
+}
+
+.url a {
+    
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.url a:hover {
+    transition: .4s;
+    color: #4444BF;
+}
+
+.botao {
+    margin-top: 5rem;
+    border: none;
+    border-radius: 6px;
+    padding: 1rem 6rem; 
+    font-size: 1rem;
+    font-family: var(--font-secundaria);
+    font-weight: 600;
+    background-color: var(--primary-color);
+    color: var(--gray-background);
+}
+
+.botao:hover{
+    
+    transition: .4s;
+    background-color: #4444BF;
+}
+
+@media screen and (min-width: 750px) {
+    .description {
+        padding: 0 8rem;
+    }
+}

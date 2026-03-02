@@ -1,0 +1,24 @@
+.link {
+    background-color: var(--gray-dark);
+    color: var(--text-white);
+    text-decoration: none;
+    font-family: var(--font-principal);
+    font-weight: 500;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+}
+
+.link:hover {
+    transition: .5s;
+    background-color: var(--gray-secundary);
+}
+
+.ativo {
+    background-color: var(--gray-secundary);
+}
+
+@media screen and (min-width: 730px) {
+    .link {
+        padding: 1rem 3rem;
+    }
+}
