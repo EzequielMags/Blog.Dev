@@ -1,9 +1,17 @@
 import styles from "./card.module.css"
 import imagemnotfound from "../../assets/image-teste.png"
+import { motion } from "framer-motion";
 import { Link } from "react-router"
+
 export default function CardPost({post}) {
     return(
-        <div className={styles.container}>
+        <motion.div 
+        initial={{ opacity: 0, scale: 0.9 }}
+        whileInView={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.8 }}
+        whileHover={{ scale: 1.03 }}
+        viewport={{ once: true }}
+        className={styles.container}>
             <img src={post.cover_image ? post.cover_image : imagemnotfound } alt="Imagem do Artigo" className={styles.image}/>
             <div className={styles.body}>
                 <div className={styles.conteudo}>
@@ -18,13 +26,15 @@ export default function CardPost({post}) {
                     <Link to={`/blog-post/${post.slug}`} className={styles.botao}>
                         Ler Mais
                     </Link>
-
-                <h3 className={styles.autor}>
-                    {post.user.name}
-                </h3>
+                    <div className={styles.divAutor}>
+                      
+                        <h3 className={styles.autor}>
+                            {post.user.name}
+                        </h3>
+                    </div>
                 </div>
             </div>
-        </div>
+        </motion.div>
     )
 }
 

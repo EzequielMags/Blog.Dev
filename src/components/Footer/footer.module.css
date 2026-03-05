@@ -1,0 +1,22 @@
+.rodape {
+    padding: 1.5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--primary-color);
+    border-radius: 6px 6px 0 0;
+} 
+
+.autor {
+    font-size: 1rem;
+    color: var(--gray-background);
+}
+
+.logo {
+    font-size: 1rem;
+    color: var(--gray-background);
+}
+
+.rd img{
+    width: 60%;
+}

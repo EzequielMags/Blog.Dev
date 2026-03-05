@@ -1,4 +1,5 @@
 .container {
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -8,6 +9,7 @@
 .banner {
     max-width: 100%;
     border-radius: 8px;
+    margin: 2rem auto;
 }
 
 .title {
@@ -40,7 +42,7 @@
 }
 
 .botao {
-    margin-top: 5rem;
+    margin: 8rem 0 ;
     border: none;
     border-radius: 6px;
     padding: 1rem 6rem; 

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import CardPost from "../Card";
 import styles from "./CardContainer.module.css"
-export default function CardContainer() {
+export default function CardContainer({ pesquisa }) {
     const [posts, setPosts] = useState([])
 
     useEffect(() => {
@@ -11,13 +11,17 @@ export default function CardContainer() {
     }, [])
 
     return(
-        <div className={styles.container}>
-            {posts.map((post) => (
+<div className={styles.container}>
+        
+        {posts.filter((post) => post.title.toLowerCase().includes(pesquisa))
+        .map((post) => (
                 <CardPost
                     key={post.id}
                     post={post}
                 />
             ))}
+        
+            
         </div>
     )
 }

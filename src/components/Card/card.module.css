@@ -29,6 +29,7 @@
 }
 
 .titulo {
+    margin-top: 1.5rem;
     font-size: 18px;
     font-weight: 500;
 }
@@ -69,7 +70,17 @@
     background-color: var(--secundary-color);
 }
 
+.divAutor {
+    display: flex;
+    align-items: center;
+}
+
 .autor {
     font-size: 14px;
     font-weight: 500;
+}
+
+.perfil_image {
+    border-radius: 6px;
+    width: 15%;
 }
