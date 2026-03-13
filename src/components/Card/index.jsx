@@ -4,6 +4,11 @@ import { motion } from "framer-motion";
 import { Link } from "react-router"
 
 export default function CardPost({post}) {
+
+    if (!post) {
+        return <p>papap</p>
+    }
+    
     return(
         <motion.div 
         initial={{ opacity: 0, scale: 0.9 }}

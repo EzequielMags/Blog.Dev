@@ -2,6 +2,7 @@ import { useNavigate, useParams } from "react-router-dom"
 import styles from "./postcard.module.css"
 import { useEffect, useState } from "react"
 import Footer from "../../components/Footer"
+import NotFound from "../NotFound"
 
 export default function PostCard() {
 
@@ -23,7 +24,7 @@ export default function PostCard() {
         <>
             <main className={styles.container}>
                 {!post ? (
-                    <p>Carregando post...</p>
+                    navigate("/notfound")
 
                 
                 ) : (

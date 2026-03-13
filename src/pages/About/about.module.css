@@ -1,0 +1,39 @@
+ .container {
+    min-height: calc(100vh - 120px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    color: #f5f5f5;
+}
+
+.content {
+    max-width: 800px;
+    width: 100%;
+}
+
+.title {
+    font-size: 2.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #9ca3af;
+    margin-bottom: 2rem;
+}
+
+.textBlock {
+    margin-bottom: 1.5rem;
+}
+
+.textBlock h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.textBlock p {
+    line-height: 1.6;
+    font-size: 0.98rem;
+    color: #e5e7eb;
+}
